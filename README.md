@@ -1,5 +1,7 @@
 # china-context-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mouseart2025-china-context-mcp-e4511f47/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mouseart2025-china-context-mcp-e4511f47)
+
 把**中文世界的数据源**桥接成 AI 工具。零凭证、免交付、可验证。
 
 🔎 已收录进官方 MCP Registry：`io.github.mouseart2025/china-context-mcp` —— [查看详情](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.mouseart2025/china-context-mcp/versions/latest)
